@@ -1,5 +1,5 @@
-# IoT デバイス制御システム (NestJS)
-🇯🇵 [日本語](#日本語) | 🇰🇷 [한국어](#한국어)
+# Iot AIR CONDITIONER DEVICE CONTROL SYSTEM (NestJS)
+### 🇯🇵 [日本語](#日本語)   |   🇰🇷 [한국어](#한국어)
 
 ---
 ### 日本語
